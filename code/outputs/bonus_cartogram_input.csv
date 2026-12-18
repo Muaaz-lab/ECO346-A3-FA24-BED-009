@@ -1,0 +1,170 @@
+ADMIN,ISO_A3_EH,CONTINENT,s2023,pop2023
+India,IND,Asia,6.017,1438069596.0
+China,CHN,Asia,6.177,1410710000.0
+United States of America,USA,North America,5.617,336755052.0
+Indonesia,IDN,Asia,0.203,281190067.0
+Pakistan,PAK,Asia,6.6,247504495.0
+Nigeria,NGA,Africa,0.269,227882945.0
+Brazil,BRA,South America,7.15,211140729.0
+Bangladesh,BGD,Asia,1.062,171466990.0
+Russia,RUS,Europe,0.223,143826130.0
+Mexico,MEX,North America,6.636,129739759.0
+Ethiopia,ETH,Africa,0.225,128691692.0
+Japan,JPN,Asia,9.572,124516650.0
+Philippines,PHL,Asia,1.559,114891199.0
+Egypt,EGY,Africa,2.222,114535772.0
+Democratic Republic of the Congo,COD,Africa,14.075,105789731.0
+Vietnam,VNM,Asia,9.288,100352192.0
+Iran,IRN,Asia,0.178,90608707.0
+Turkey,TUR,Asia,5.754,85325965.0
+Germany,DEU,Europe,12.605,83287273.0
+Thailand,THA,Asia,2.698,71702435.0
+United Kingdom,GBR,Europe,4.745,68526000.0
+France,FRA,Europe,4.355,68372286.0
+United Republic of Tanzania,TZA,Africa,0.284,66617606.0
+South Africa,ZAF,Africa,6.358,63212384.0
+Italy,ITA,Europe,11.742,58984216.0
+Kenya,KEN,Africa,4.531,55339003.0
+Myanmar,MMR,Asia,0.521,54133798.0
+Colombia,COL,South America,1.559,52321152.0
+South Korea,KOR,Asia,5.383,51712619.0
+Sudan,SDN,Africa,0.965,50042791.0
+Uganda,UGA,Africa,2.6,48656601.0
+Spain,ESP,Europe,17.409,48352528.0
+Algeria,DZA,Africa,0.907,46164219.0
+Argentina,ARG,South America,2.208,45538401.0
+Iraq,IRQ,Asia,0.262,45074049.0
+Afghanistan,AFG,Asia,9.278,41454761.0
+Canada,CAN,North America,1.31,40049088.0
+Yemen,YEM,Asia,10.156,39390799.0
+Morocco,MAR,Africa,4.969,37712505.0
+Angola,AGO,Africa,2.476,36749906.0
+Poland,POL,Europe,6.712,36687353.0
+Uzbekistan,UZB,Asia,0.586,35652307.0
+Malaysia,MYS,Asia,1.725,35126298.0
+Peru,PER,South America,1.38,33845617.0
+Ghana,GHA,Africa,0.617,33787914.0
+Saudi Arabia,SAU,Asia,0.729,33702731.0
+Mozambique,MOZ,Africa,0.351,33635160.0
+Madagascar,MDG,Africa,3.226,31195932.0
+Ivory Coast,CIV,Africa,0.182,31165654.0
+Nepal,NPL,Asia,0.935,29694614.0
+Cameroon,CMR,Africa,0.277,28372687.0
+Venezuela,VEN,South America,0.014,28300854.0
+Australia,AUS,Oceania,16.473,26659922.0
+North Korea,PRK,Asia,0.561,26418204.0
+Niger,NER,Africa,2.062,26159867.0
+Mali,MLI,Africa,2.496,23769127.0
+Syria,SYR,Asia,0.4,23594623.0
+Taiwan,TWN,Asia,4.573,23317145.0
+Burkina Faso,BFA,Africa,5.325,23025776.0
+Sri Lanka,LKA,Asia,6.101,22037000.0
+Malawi,MWI,Africa,0.546,21104482.0
+Zambia,ZMB,Africa,0.771,20723965.0
+Kazakhstan,KAZ,Asia,1.646,20330104.0
+Chile,CHL,South America,20.105,19658835.0
+Chad,TCD,Africa,0.0,19319064.0
+Romania,ROU,Europe,3.916,19061062.0
+Somalia,SOM,Africa,16.667,18358615.0
+Guatemala,GTM,North America,1.61,18124838.0
+Senegal,SEN,Africa,7.195,18077573.0
+Ecuador,ECU,South America,0.112,17980083.0
+Netherlands,NLD,Europe,16.347,17877117.0
+Cambodia,KHM,Asia,6.029,17423880.0
+Zimbabwe,ZWE,Africa,0.3,16340822.0
+Guinea,GIN,Africa,0.75,14405468.0
+Benin,BEN,Africa,3.0,14111034.0
+Rwanda,RWA,Africa,3.636,13954471.0
+Burundi,BDI,Africa,0.0,13689450.0
+Bolivia,BOL,South America,2.789,12244159.0
+Tunisia,TUN,Africa,2.303,12200431.0
+Belgium,BEL,Europe,9.534,11779946.0
+Haiti,HTI,North America,0.0,11637398.0
+South Sudan,SSD,Africa,1.786,11483374.0
+Jordan,JOR,Asia,14.514,11439213.0
+Dominican Republic,DOM,North America,5.537,11331265.0
+Cuba,CUB,North America,1.064,11019931.0
+Czechia,CZE,Europe,3.813,10864042.0
+Honduras,HND,North America,8.327,10644851.0
+Portugal,PRT,Europe,11.183,10578174.0
+Sweden,SWE,Europe,1.873,10536632.0
+United Arab Emirates,ARE,Asia,8.595,10483751.0
+Greece,GRC,Europe,18.169,10407351.0
+Tajikistan,TJK,Asia,0.0,10389799.0
+Papua New Guinea,PNG,Oceania,0.211,10389635.0
+Azerbaijan,AZE,Asia,0.241,10153958.0
+Israel,ISR,Asia,11.055,9849000.0
+Hungary,HUN,Europe,19.499,9592186.0
+Belarus,BLR,Europe,0.551,9178298.0
+Austria,AUT,Europe,9.707,9131761.0
+Switzerland,CHE,Europe,6.593,8888822.0
+Sierra Leone,SLE,Africa,9.524,8460512.0
+Togo,TGO,Africa,15.493,8223850.0
+Laos,LAO,Asia,0.153,7664993.0
+Turkmenistan,TKM,Asia,0.0,7364438.0
+Libya,LBY,Africa,0.03,7305659.0
+Kyrgyzstan,KGZ,Asia,0.0,7099750.0
+Paraguay,PRY,South America,0.0,6844146.0
+Nicaragua,NIC,North America,0.664,6823613.0
+Republic of Serbia,SRB,Europe,0.127,6623183.0
+Bulgaria,BGR,Europe,8.782,6446596.0
+El Salvador,SLV,North America,20.067,6309624.0
+Republic of the Congo,COG,Africa,0.187,6182885.0
+Denmark,DNK,Europe,10.8,5946952.0
+Lebanon,LBN,Asia,22.293,5773493.0
+Finland,FIN,Europe,0.883,5583911.0
+Norway,NOR,Europe,0.234,5519601.0
+Liberia,LBR,Africa,0.0,5493031.0
+Slovakia,SVK,Europe,2.066,5426740.0
+Ireland,IRL,Europe,2.06,5311538.0
+New Zealand,NZL,Oceania,0.863,5200000.0
+Palestine,PSE,Asia,40.0,5165775.0
+Central African Republic,CAF,Africa,0.0,5152421.0
+Costa Rica,CRI,North America,0.768,5105525.0
+Oman,OMN,Asia,4.667,5049269.0
+Mauritania,MRT,Africa,6.699,5022441.0
+Kuwait,KWT,Asia,0.212,4853420.0
+Panama,PAN,North America,6.636,4458759.0
+Croatia,HRV,Europe,2.351,3859686.0
+Georgia,GEO,Asia,0.208,3715483.0
+Mongolia,MNG,Asia,2.292,3481145.0
+Eritrea,ERI,Africa,10.204,3470390.0
+Uruguay,URY,South America,3.822,3388081.0
+Puerto Rico,PRI,North America,4.271,3203794.0
+Bosnia and Herzegovina,BIH,Europe,1.455,3185073.0
+Armenia,ARM,Asia,8.902,2964300.0
+Namibia,NAM,Africa,26.984,2963095.0
+Lithuania,LTU,Europe,13.019,2871585.0
+Jamaica,JAM,North America,2.725,2839786.0
+Gambia,GMB,Africa,0.0,2697845.0
+Qatar,QAT,Asia,3.335,2656032.0
+Gabon,GAB,Africa,0.0,2484789.0
+Botswana,BWA,Africa,0.31,2480244.0
+Moldova,MDA,Europe,1.417,2457783.0
+Albania,ALB,Europe,3.33,2411658.0
+Guinea-Bissau,GNB,Africa,0.0,2153339.0
+Slovenia,SVN,Europe,6.302,2120461.0
+Latvia,LVA,Europe,3.762,1883710.0
+Equatorial Guinea,GNQ,Africa,0.0,1847549.0
+North Macedonia,MKD,Europe,5.225,1827816.0
+East Timor,TLS,Asia,0.0,1384286.0
+Estonia,EST,Europe,12.544,1370286.0
+Trinidad and Tobago,TTO,North America,0.105,1367510.0
+Cyprus,CYP,Asia,15.572,1344976.0
+eSwatini,SWZ,Africa,4.545,1230506.0
+Djibouti,DJI,Africa,0.0,1152944.0
+Fiji,FJI,Oceania,0.87,924145.0
+Guyana,GUY,South America,1.449,826353.0
+Solomon Islands,SLB,Oceania,9.091,800005.0
+Bhutan,BTN,Asia,0.0,786385.0
+Luxembourg,LUX,Europe,20.567,666430.0
+Suriname,SUR,South America,0.578,628886.0
+Montenegro,MNE,Europe,0.477,623529.0
+Brunei,BRN,Asia,0.0,458949.0
+Belize,BLZ,North America,2.222,411106.0
+The Bahamas,BHS,North America,0.905,399440.0
+Iceland,ISL,Europe,0.0,385663.0
+Vanuatu,VUT,Oceania,12.5,320409.0
+New Caledonia,NCL,Oceania,7.443,289870.0
+Greenland,GRL,North America,0.0,56865.0
+Falkland Islands,FLK,South America,0.0,3498.0

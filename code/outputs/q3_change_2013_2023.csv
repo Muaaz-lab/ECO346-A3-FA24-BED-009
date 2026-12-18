@@ -1,0 +1,170 @@
+ADMIN,ISO_A3_EH,CONTINENT,s2013,s2023,change
+Palestine,PSE,Asia,0.0,40.0,40.0
+Namibia,NAM,Africa,1.481,26.984,25.503
+Lebanon,LBN,Asia,0.0,22.293,22.293
+Chile,CHL,South America,0.014,20.105,20.091
+El Salvador,SLV,North America,0.0,20.067,20.067
+Hungary,HUN,Europe,0.066,19.499,19.433
+Luxembourg,LUX,Europe,3.804,20.567,16.763
+Somalia,SOM,Africa,0.0,16.667,16.667
+Netherlands,NLD,Europe,0.408,16.347,15.939000000000002
+Togo,TGO,Africa,0.0,15.493,15.493
+Australia,AUS,Oceania,1.543,16.473,14.93
+Jordan,JOR,Asia,0.0,14.514,14.514
+Cyprus,CYP,Asia,1.166,15.572,14.405999999999999
+Democratic Republic of the Congo,COD,Africa,0.0,14.075,14.075
+Spain,ESP,Europe,4.654,17.409,12.754999999999999
+Estonia,EST,Europe,0.0,12.544,12.544
+Vanuatu,VUT,Oceania,0.0,12.5,12.5
+Lithuania,LTU,Europe,1.193,13.019,11.826
+Greece,GRC,Europe,6.475,18.169,11.694
+Israel,ISR,Asia,0.799,11.055,10.256
+Portugal,PRT,Europe,0.953,11.183,10.23
+Eritrea,ERI,Africa,0.0,10.204,10.204
+Yemen,YEM,Asia,0.0,10.156,10.156
+Sierra Leone,SLE,Africa,0.0,9.524,9.524
+Denmark,DNK,Europe,1.502,10.8,9.298
+Vietnam,VNM,Asia,0.008,9.288,9.280000000000001
+Solomon Islands,SLB,Oceania,0.0,9.091,9.091
+Armenia,ARM,Asia,0.0,8.902,8.902
+Austria,AUT,Europe,0.976,9.707,8.731000000000002
+United Arab Emirates,ARE,Asia,0.082,8.595,8.513
+Japan,JPN,Asia,1.187,9.572,8.385
+Honduras,HND,North America,0.0,8.327,8.327
+Germany,DEU,Europe,4.863,12.605,7.742
+New Caledonia,NCL,Oceania,0.0,7.443,7.443
+Senegal,SEN,Africa,0.0,7.195,7.195
+Brazil,BRA,South America,0.0,7.15,7.15
+Poland,POL,Europe,0.0,6.712,6.712
+Panama,PAN,North America,0.0,6.636,6.636
+Mexico,MEX,North America,0.037,6.636,6.599
+Afghanistan,AFG,Asia,2.703,9.278,6.575000000000001
+Pakistan,PAK,Asia,0.133,6.6,6.467
+South Africa,ZAF,Africa,0.02,6.358,6.338
+Belgium,BEL,Europe,3.221,9.534,6.313000000000001
+Cambodia,KHM,Asia,0.0,6.029,6.029
+China,CHN,Asia,0.154,6.177,6.023
+Sri Lanka,LKA,Asia,0.167,6.101,5.934
+Switzerland,CHE,Europe,0.728,6.593,5.865
+Turkey,TUR,Asia,0.0,5.754,5.754
+India,IND,Asia,0.301,6.017,5.716
+Bulgaria,BGR,Europe,3.231,8.782,5.551
+Dominican Republic,DOM,North America,0.056,5.537,5.481
+United States of America,USA,North America,0.223,5.617,5.394
+South Korea,KOR,Asia,0.311,5.383,5.072
+North Macedonia,MKD,Europe,0.164,5.225,5.061
+Morocco,MAR,Africa,0.0,4.969,4.969
+Slovenia,SVN,Europe,1.392,6.302,4.91
+Oman,OMN,Asia,0.0,4.667,4.667
+eSwatini,SWZ,Africa,0.0,4.545,4.545
+Taiwan,TWN,Asia,0.127,4.573,4.446000000000001
+Italy,ITA,Europe,7.548,11.742,4.194000000000001
+United Kingdom,GBR,Europe,0.561,4.745,4.184
+Kenya,KEN,Africa,0.371,4.531,4.16
+Puerto Rico,PRI,North America,0.186,4.271,4.085
+Burkina Faso,BFA,Africa,1.333,5.325,3.992
+Uruguay,URY,South America,0.0,3.822,3.822
+Latvia,LVA,Europe,0.0,3.762,3.762
+Mauritania,MRT,Africa,3.061,6.699,3.638
+Rwanda,RWA,Africa,0.0,3.636,3.636
+France,FRA,Europe,0.9,4.355,3.4550000000000005
+Qatar,QAT,Asia,0.0,3.335,3.335
+Albania,ALB,Europe,0.0,3.33,3.33
+Romania,ROU,Europe,0.722,3.916,3.194
+Benin,BEN,Africa,0.0,3.0,3.0
+Bolivia,BOL,South America,0.0,2.789,2.789
+Jamaica,JAM,North America,0.0,2.725,2.725
+Madagascar,MDG,Africa,0.606,3.226,2.62
+Angola,AGO,Africa,0.123,2.476,2.3529999999999998
+Croatia,HRV,Europe,0.072,2.351,2.279
+Tunisia,TUN,Africa,0.055,2.303,2.2479999999999998
+Belize,BLZ,North America,0.0,2.222,2.222
+Egypt,EGY,Africa,0.018,2.222,2.204
+Argentina,ARG,South America,0.014,2.208,2.1940000000000004
+Mongolia,MNG,Asia,0.199,2.292,2.093
+Niger,NER,Africa,0.0,2.062,2.062
+Ireland,IRL,Europe,0.0,2.06,2.06
+Thailand,THA,Asia,0.747,2.698,1.951
+Sweden,SWE,Europe,0.026,1.873,1.847
+South Sudan,SSD,Africa,0.0,1.786,1.786
+Kazakhstan,KAZ,Asia,0.0,1.646,1.646
+Malaysia,MYS,Asia,0.099,1.725,1.6260000000000001
+Uganda,UGA,Africa,0.977,2.6,1.6230000000000002
+Guatemala,GTM,North America,0.0,1.61,1.61
+Philippines,PHL,Asia,0.0,1.559,1.559
+Colombia,COL,South America,0.014,1.559,1.545
+Bosnia and Herzegovina,BIH,Europe,0.0,1.455,1.455
+Czechia,CZE,Europe,2.363,3.813,1.4500000000000002
+Guyana,GUY,South America,0.0,1.449,1.449
+Moldova,MDA,Europe,0.0,1.417,1.417
+Mali,MLI,Africa,1.364,2.496,1.132
+Canada,CAN,North America,0.229,1.31,1.081
+Peru,PER,South America,0.46,1.38,0.9199999999999999
+Algeria,DZA,Africa,0.0,0.907,0.907
+The Bahamas,BHS,North America,0.0,0.905,0.905
+Fiji,FJI,Oceania,0.0,0.87,0.87
+Finland,FIN,Europe,0.014,0.883,0.869
+Sudan,SDN,Africa,0.097,0.965,0.868
+New Zealand,NZL,Oceania,0.023,0.863,0.84
+Bangladesh,BGD,Asia,0.244,1.062,0.8180000000000001
+Zambia,ZMB,Africa,0.0,0.771,0.771
+Guinea,GIN,Africa,0.0,0.75,0.75
+Saudi Arabia,SAU,Asia,0.014,0.729,0.715
+Nicaragua,NIC,North America,0.0,0.664,0.664
+Ghana,GHA,Africa,0.0,0.617,0.617
+Uzbekistan,UZB,Asia,0.0,0.586,0.586
+Suriname,SUR,South America,0.0,0.578,0.578
+Costa Rica,CRI,North America,0.196,0.768,0.5720000000000001
+Belarus,BLR,Europe,0.0,0.551,0.551
+North Korea,PRK,Asia,0.046,0.561,0.515
+Cuba,CUB,North America,0.571,1.064,0.4930000000000001
+Montenegro,MNE,Europe,0.0,0.477,0.477
+Myanmar,MMR,Asia,0.08,0.521,0.441
+Syria,SYR,Asia,0.0,0.4,0.4
+Nepal,NPL,Asia,0.571,0.935,0.3640000000000001
+Mozambique,MOZ,Africa,0.0,0.351,0.351
+Botswana,BWA,Africa,0.0,0.31,0.31
+Zimbabwe,ZWE,Africa,0.0,0.3,0.3
+Cameroon,CMR,Africa,0.0,0.277,0.277
+Azerbaijan,AZE,Asia,0.0,0.241,0.241
+Norway,NOR,Europe,0.0,0.234,0.234
+Russia,RUS,Europe,0.001,0.223,0.222
+Kuwait,KWT,Asia,0.0,0.212,0.212
+Papua New Guinea,PNG,Oceania,0.0,0.211,0.211
+Georgia,GEO,Asia,0.0,0.208,0.208
+Nigeria,NGA,Africa,0.069,0.269,0.2
+Indonesia,IDN,Asia,0.004,0.203,0.199
+Republic of the Congo,COG,Africa,0.0,0.187,0.187
+Ivory Coast,CIV,Africa,0.0,0.182,0.182
+Iran,IRN,Asia,0.0,0.178,0.178
+Iraq,IRQ,Asia,0.085,0.262,0.177
+Laos,LAO,Asia,0.0,0.153,0.153
+Republic of Serbia,SRB,Europe,0.0,0.127,0.127
+United Republic of Tanzania,TZA,Africa,0.167,0.284,0.11699999999999997
+Ecuador,ECU,South America,0.0,0.112,0.112
+Ethiopia,ETH,Africa,0.115,0.225,0.11
+Trinidad and Tobago,TTO,North America,0.0,0.105,0.105
+Malawi,MWI,Africa,0.488,0.546,0.05800000000000005
+Venezuela,VEN,South America,0.0,0.014,0.014
+Libya,LBY,Africa,0.026,0.03,0.004
+Haiti,HTI,North America,0.0,0.0,0.0
+Greenland,GRL,North America,0.0,0.0,0.0
+Falkland Islands,FLK,South America,0.0,0.0,0.0
+East Timor,TLS,Asia,0.0,0.0,0.0
+Chad,TCD,Africa,0.0,0.0,0.0
+Turkmenistan,TKM,Asia,0.0,0.0,0.0
+Kyrgyzstan,KGZ,Asia,0.0,0.0,0.0
+Tajikistan,TJK,Asia,0.0,0.0,0.0
+Bhutan,BTN,Asia,0.0,0.0,0.0
+Gambia,GMB,Africa,0.0,0.0,0.0
+Equatorial Guinea,GNQ,Africa,0.0,0.0,0.0
+Gabon,GAB,Africa,0.0,0.0,0.0
+Burundi,BDI,Africa,0.0,0.0,0.0
+Central African Republic,CAF,Africa,0.0,0.0,0.0
+Liberia,LBR,Africa,0.0,0.0,0.0
+Guinea-Bissau,GNB,Africa,0.0,0.0,0.0
+Iceland,ISL,Europe,0.0,0.0,0.0
+Brunei,BRN,Asia,0.0,0.0,0.0
+Paraguay,PRY,South America,0.0,0.0,0.0
+Djibouti,DJI,Africa,0.0,0.0,0.0
+Slovakia,SVK,Europe,2.07,2.066,-0.0040000000000000036

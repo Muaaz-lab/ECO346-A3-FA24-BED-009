@@ -1,16 +1,59 @@
-# ECO346 Assignment 3 — Solar power across the world (Fall 2026)
+<div align="center">
 
-**Course:** ECO346 Data Visualization Techniques for Economists (Section A)
-**Student:** Ahmad Muaaz — FA24-BED-009
-**Focus country:** k = ((9 − 1) mod 217) + 1 = **9 → American Samoa (ASM)** (9th row of `countries.csv`)
-**Language:** Python (pandas, geopandas, matplotlib)
-**Due:** Tuesday 22 December 2026, 11:30 am
+# ☀️ Solar Power Across the World
+
+### Mapping the 2023 solar share of electricity — joins, projections, change, and a Dorling cartogram
+
+<br>
+
+![Course](https://img.shields.io/badge/ECO346-Data%20Visualization%20for%20Economists-1f4e79?style=for-the-badge)
+![Assignment](https://img.shields.io/badge/Assignment-3-e9a23b?style=for-the-badge)
+![Session](https://img.shields.io/badge/Fall-2026-2a9d8f?style=for-the-badge)
+![Due](https://img.shields.io/badge/Due-22%20Dec%202026-c1121f?style=for-the-badge)
+![Language](https://img.shields.io/badge/Python-3.13-3776ab?style=for-the-badge&logo=python&logoColor=white)
+
+<br>
+
+**Ahmad Muaaz** · FA24-BED-009 · Section A
+*COMSATS University Islamabad, Lahore Campus*
+
+</div>
 
 ---
 
-## Repository layout
+## At a Glance
 
-```
+| | |
+|---|---|
+| **Focus country** | **American Samoa (ASM)** — `k = ((9 − 1) mod 217) + 1 = 9` |
+| **2023 solar share** | **0.0%** of electricity generation (no map unit) |
+| **Best join key** | `ISO_A3_EH` — **169 of 177** map units receive a value |
+| **Mapped units with no data** | **7** (excluding Antarctica) |
+| **Largest increase, 2013–2023** | **Palestine, +40.0 pp** (0.0% → 40.0%) |
+| **Only fall, 2013–2023** | **Slovakia, −0.004 pp** (2.070% → 2.066%) |
+| **Bonus** | Dorling cartogram, circles sized by 2023 population — **included** |
+
+> **One-sentence takeaway:** land area is a misleading denominator for solar progress — the equal-area projection and the population-weighted cartogram each tell a different story from a standard Web Mercator map.
+
+---
+
+## Contents
+
+1. [Repository Map](#repo-map)
+2. [Reproduce the Analysis](#reproduce)
+3. [Data and Definitions](#data)
+4. [Question 1 — Joining Data to a World Map](#q1)
+5. [Question 2 — Projections Change What a Map Says](#q2)
+6. [Question 3 — Mapping Change](#q3)
+7. [Bonus — Dorling Cartogram](#bonus)
+8. [Figure Index](#figures)
+
+---
+
+<a id="repo-map"></a>
+## Repository Map
+
+```text
 ECO346-A3-FA24-BED-009/
 ├── code/
 │   ├── a3_analysis.py                    # full reproducible pipeline (reads data from the course repo)
@@ -29,34 +72,40 @@ ECO346-A3-FA24-BED-009/
 └── README.md                             # this file — written answers
 ```
 
-## Reproducing
+<a id="reproduce"></a>
+## Reproduce the Analysis
 
-```
+```bash
 pip install pandas numpy geopandas pyogrio shapely pyproj matplotlib
 python code/a3_analysis.py
 ```
 
-In Google Colab: `!git clone <this repo>`, `!pip -q install geopandas pyogrio`, then either
-`!python code/a3_analysis.py` or paste the file into a cell (it works without `__file__`).
+**Google Colab:** `!git clone <this repo>` · `!pip -q install geopandas pyogrio` · then either `!python code/a3_analysis.py` or paste the file into a cell (it works without `__file__`).
 
-The script reads every file directly from the course repository (no local copies):
+<a id="data"></a>
+## Data and Definitions
 
-- `https://raw.githubusercontent.com/rafi-amiruddin/DVTE/main/data/geo/world_ne110.gpkg` (177 map units)
-- `https://raw.githubusercontent.com/rafi-amiruddin/DVTE/main/data/external/owid_energy_solar.csv`
-- `https://raw.githubusercontent.com/rafi-amiruddin/DVTE/main/data/countries.csv` (217 economies)
-- `https://raw.githubusercontent.com/rafi-amiruddin/DVTE/main/data/wdi_multi.csv` (bonus only)
+Every file is read directly from the course repository — no local copies.
 
-**Map design (every map).** Titles name the variable, year and source; legends carry units; the projection is stated on each figure; areas with no data are gray and labelled "No data"; Antarctica is omitted. The ocean is a pale blue so that the white "no change" class in the diverging map still reads as land. Projections: Equal Earth (EPSG:8857) and Web Mercator (EPSG:3857).
+| File | Content | URL |
+|---|---|---|
+| `geo/world_ne110.gpkg` | World map, 177 units | `…/DVTE/main/data/geo/world_ne110.gpkg` |
+| `external/owid_energy_solar.csv` | Solar share of electricity, by country and year | `…/DVTE/main/data/external/owid_energy_solar.csv` |
+| `countries.csv` | 217 economies used to pick the focus country | `…/DVTE/main/data/countries.csv` |
+| `wdi_multi.csv` | Population, 2023 (bonus only) | `…/DVTE/main/data/wdi_multi.csv` |
+
+**Design rules applied to every map:** the title names the variable, year and source; the legend carries units; the projection is stated on the figure; areas with no data are gray and labelled **No data**; Antarctica is omitted. The ocean is pale blue so that the white *no change* class in the diverging map still reads as land.
 
 ---
 
-## 1. Joining data to a world map [20]
+<a id="q1"></a>
+## Question 1 — Joining Data to a World Map `[20 marks]`
 
 ### 1.1 Countries remaining in 2023
 
 From `owid_energy_solar.csv`, keep `year == 2023` and rows with a non-missing `solar_share_elec`, then drop rows whose `iso_code` is empty (regional/income aggregates such as "World", "ASEAN (Ember)") or begins with `OWID_`.
 
-**210 countries remain** (210 unique `iso_code` values; 293 rows exist for 2023, 248 with a value, 38 of them aggregates with an empty `iso_code`).
+> **Result: 210 countries remain** — 210 unique `iso_code` values. Of 293 rows for 2023, 248 carry a value and 38 of those are aggregates with an empty `iso_code`.
 
 ### 1.2 Three joins to the map (177 map units)
 
@@ -82,7 +131,7 @@ From `owid_energy_solar.csv`, keep `year == 2023` and rows with a non-missing `s
 | Somaliland | -99 | Africa |
 | Kosovo | -99 | Europe |
 
-(Antarctica is the 8th unit with no value and is excluded from the list.)
+*Antarctica is the 8th unit with no value and is excluded from the list.*
 
 **Data rows that find no map unit: 41** (210 − 169). Full list: `code/outputs/q1_data_rows_without_map_unit.csv`.
 
@@ -96,7 +145,7 @@ From `owid_energy_solar.csv`, keep `year == 2023` and rows with a non-missing `s
 
 | Item | Value |
 |---|---|
-| 2023 solar share of electricity | **0.0%** (0.0% of electricity generation) |
+| 2023 solar share of electricity | **0.0%** |
 | Map unit after the join | **None** |
 | Change 2013–2023 | **No change can be computed** (no map unit) |
 
@@ -104,9 +153,14 @@ From `owid_energy_solar.csv`, keep `year == 2023` and rows with a non-missing `s
 
 ### 1.5 Map of the 2023 solar share (Equal Earth)
 
-**Figure:** `figures/fig1_solar_2023_equal_earth.svg` — Equal Earth projection, Antarctica omitted, 6-class sequential palette (ColorBrewer YlOrRd, breaks 1 / 2.5 / 5 / 10 / 20 / 40 %), gray for the 7 mapped units without a 2023 value, legend in % of electricity generation.
+![Figure 1 — Solar share of electricity by country, 2023, Equal Earth projection](figures/fig1_solar_2023_equal_earth.svg)
 
-## 2. Projections change what a map says [15]
+*Equal Earth projection, Antarctica omitted, 6-class sequential palette (ColorBrewer YlOrRd, breaks 1 / 2.5 / 5 / 10 / 20 / 40 %), gray for the 7 mapped units without a 2023 value.*
+
+---
+
+<a id="q2"></a>
+## Question 2 — Projections Change What a Map Says `[15 marks]`
 
 ### 2.1 Continent share of total area (%), excluding Antarctica
 
@@ -120,17 +174,22 @@ From `owid_energy_solar.csv`, keep `year == 2023` and rows with a non-missing `s
 | Oceania | 3.3 | 6.3 |
 | Seven seas (open ocean) | 0.0 | 0.0 |
 
-Shares are computed from projected polygon areas of the 176 units that are not Antarctica (areas in m²; `make_valid()` applied first). Rounded to one decimal place; columns may not add to exactly 100.0 because of rounding.
+*Shares come from projected polygon areas of the 176 units that are not Antarctica (m², `make_valid()` applied first); rounded to one decimal, so columns may not add to exactly 100.0.*
 
 ### 2.2 The Question 1 map in both projections
 
-**Figure:** `figures/fig2_mercator_vs_equal_earth.svg` — panel A is Web Mercator (EPSG:3857), panel B is Equal Earth (EPSG:8857); same variable, year, classes, palette and one shared legend. Only the projection differs.
+![Figure 2 — Web Mercator (left) beside Equal Earth (right)](figures/fig2_mercator_vs_equal_earth.svg)
+
+*Panel A is Web Mercator (EPSG:3857); panel B is Equal Earth (EPSG:8857). Same variable, year, classes, palette and one shared legend — only the projection differs.*
 
 ### 2.3 Which projection a choropleth should use (73 words)
 
 > A choropleth should use Equal Earth. Equal Earth keeps area honest: Africa covers 22.2% of mapped land there but only 10.2% in Web Mercator, while Europe jumps from 17.1% to 31.1%, almost double its true share. Because a choropleth asks readers to judge values by coloured area, Mercator's high-latitude stretching makes Europe and North America look more important than they are and shrinks Africa, so Equal Earth's equal-area geometry matches the visual encoding.
 
-## 3. Mapping change [15]
+---
+
+<a id="q3"></a>
+## Question 3 — Mapping Change `[15 marks]`
 
 ### 3.1 Change in solar share, 2023 minus 2013
 
@@ -141,25 +200,30 @@ Shares are computed from projected polygon areas of the 176 units that are not A
 | Countries showing a rise | 148 |
 | Countries with no change (0.0 in both years) | 20 |
 | Largest increase | **Palestine, +40.0 pp** (0.0% → 40.0%) |
-| Change for the focus country (American Samoa) | **No change can be computed** — it has no map unit |
+| Change for the focus country (American Samoa) | **No change can be computed** — no map unit |
 
-Next largest increases: Namibia +25.5 pp (1.5% → 27.0%), Lebanon +22.3 pp, Chile +20.1 pp, El Salvador +20.1 pp.
+*Next largest increases: Namibia +25.5 pp (1.5% → 27.0%), Lebanon +22.3 pp, Chile +20.1 pp, El Salvador +20.1 pp.*
 
 ### 3.2 Palette choice and the map
 
-**Choice: a diverging palette** (blue for falls, white for no change, five red classes for rises), because the variable is a signed change with a meaningful zero. Breaks: fell (below 0) | no change (0.0) | 0–2 | 2–5 | 5–10 | 10–20 | 20–40 pp.
+**Choice: a diverging palette** — blue for falls, white for no change, five red classes for rises — because the variable is a signed change with a meaningful zero. Breaks: fell (below 0) | no change (0.0) | 0–2 | 2–5 | 5–10 | 10–20 | 20–40 pp.
 
-**Figure:** `figures/fig3_change_2013_2023_diverging.svg` — Equal Earth projection, Antarctica omitted, gray for the 7 mapped units without a 2023 value.
+![Figure 3 — Change in solar share of electricity, 2013–2023, diverging palette](figures/fig3_change_2013_2023_diverging.svg)
+
+*Equal Earth projection, Antarctica omitted, gray for the 7 mapped units without a 2023 value.*
 
 ### 3.3 Defence of the diverging palette (71 words)
 
 > Change has a meaningful zero and both signs, so a diverging palette is right: of the 169 mapped countries with a change, 148 rise, 20 are unchanged and one falls (Slovakia, −0.004 pp). A sequential palette would have treated zero as the light end of a single "increase" ramp, so unchanged countries would look like tiny increases and Slovakia's fall would be coloured as a small rise, hiding the only decline.
 
-## Bonus — Dorling cartogram [up to 5 marks]
+---
 
-**Figure:** `figures/fig4_dorling_cartogram_bonus.svg`
+<a id="bonus"></a>
+## Bonus — Dorling Cartogram `[up to 5 marks]`
 
-**Method.** Each of the 169 countries with a 2023 value is one circle whose area is proportional to its 2023 population (`wdi_multi.csv`; Taiwan and the Falkland Islands are not in WDI, so OWID's 2023 population is used for those two). Circles are placed near their geographic representative points on an Equal Earth layout and pushed apart by a force-directed Dorling algorithm until no circles overlap; colour uses the same six solar-share classes as the Question 1 map, and the size key on the figure gives 10 million, 100 million and 1 billion reference circles. Circles below a 1.5 pt radius are drawn at that minimum so microstates stay visible.
+![Figure 4 — Dorling cartogram of the 2023 solar share, circles sized by population](figures/fig4_dorling_cartogram_bonus.svg)
+
+**Method.** Each of the 169 countries with a 2023 value is one circle whose area is proportional to its 2023 population (`wdi_multi.csv`; Taiwan and the Falkland Islands are not in WDI, so OWID's 2023 population is used for those two). Circles sit near their geographic representative points on an Equal Earth layout and are pushed apart by a force-directed Dorling algorithm until none overlap. Colour uses the same six solar-share classes as the Question 1 map; the size key gives 10 million, 100 million and 1 billion reference circles. Circles below a 1.5 pt radius are drawn at that minimum so microstates stay visible.
 
 **What the cartogram shows that the Question 1 map hides (69 words):**
 
@@ -167,11 +231,20 @@ Next largest increases: Namibia +25.5 pp (1.5% → 27.0%), Lebanon +22.3 pp, Chi
 
 ---
 
-### Notes on the figures
+<a id="figures"></a>
+## Figure Index
 
-| Figure | What it shows |
-|---|---|
-| `fig1_solar_2023_equal_earth.svg` | 2023 solar share of electricity, Equal Earth, sequential 6-class palette, gray no data |
-| `fig2_mercator_vs_equal_earth.svg` | Same map in Web Mercator beside Equal Earth, one shared legend |
-| `fig3_change_2013_2023_diverging.svg` | Change 2013–2023 in percentage points, diverging palette centred on zero |
-| `fig4_dorling_cartogram_bonus.svg` | Bonus: Dorling cartogram, circles sized by 2023 population, coloured by 2023 solar share |
+| Figure | File | What it shows |
+|---|---|---|
+| **1** | `fig1_solar_2023_equal_earth.svg` | 2023 solar share of electricity, Equal Earth, sequential 6-class palette, gray no data |
+| **2** | `fig2_mercator_vs_equal_earth.svg` | Same map in Web Mercator beside Equal Earth, one shared legend |
+| **3** | `fig3_change_2013_2023_diverging.svg` | Change 2013–2023 in percentage points, diverging palette centred on zero |
+| **4** | `fig4_dorling_cartogram_bonus.svg` | Bonus: Dorling cartogram, circles sized by 2023 population, coloured by 2023 solar share |
+
+---
+
+<div align="center">
+
+*ECO346 · Assignment 3 · Fall 2026 · Section A · Ahmad Muaaz (FA24-BED-009)*
+
+</div>
